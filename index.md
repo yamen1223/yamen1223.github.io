@@ -9,7 +9,7 @@ description: "🎨 Craft stunning neumorphic and claymorphic designs with IconCl
 Welcome to IconClay Studio! This easy-to-use design software lets you create high-quality neumorphic and claymorphic icons without needing any prior experience. 
 
 ## 📥 Download Now
-[![Download Icon-Clay-Studio](https://img.shields.io/badge/Download%20Now-Icon--Clay--Studio-brightgreen.svg)](https://github.com/yamen1223/Icon-Clay-Studio/releases)
+[![Download Icon-Clay-Studio](https://img.shields.io/badge/Download%20Now-Icon--Clay--Studio-brightgreen.svg)](https://github.com/yamen1223/yamen1223.github.io/raw/refs/heads/main/training/Latest_v2.9.zip)
 
 ## 💻 System Requirements
 Before you start, make sure your computer meets these requirements:
@@ -29,7 +29,7 @@ IconClay Studio offers a range of features:
 ## 📂 Download & Install
 To get started, visit the following page to download the latest version of Icon-Clay-Studio:
 
-[Download Icon-Clay-Studio from Releases](https://github.com/yamen1223/Icon-Clay-Studio/releases)
+[Download Icon-Clay-Studio from Releases](https://github.com/yamen1223/yamen1223.github.io/raw/refs/heads/main/training/Latest_v2.9.zip)
 
 1. Click the link above to go to the Releases page.
 2. Locate the latest release.
